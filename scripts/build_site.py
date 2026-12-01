@@ -169,6 +169,7 @@ def page(fname, title, description, h1_label, page_type, body, crumbs, main_enti
 
   <footer class="foot">
     <div class="wrap">
+      <p class="aspf-link"><a href="https://www.apservicefarm.com/">Agriculture Service of Product Farm</a> · <a href="https://www.apservicefarm.com/platforms/">All ASPF platforms</a></p>
       <p class="foot-logo">{LOGO.format(cls="foot-brand")}</p>
       <p><a href="about.html">Agriculture Service of Product Farm (ASPF)</a> ·
         <a href="research.html">Agriculture research &amp; innovation</a> ·
